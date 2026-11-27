@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AimForge — Foreground Service Demo</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f7f6;
+      --border: #e5e4e0;
+      --text: #141413;
+      --muted: #666560;
+      --accent: #d94e1f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 32px auto;
+      padding: 0 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: #fff1eb;
+      color: var(--accent);
+      border: 1px solid #f5c6b3;
+      border-radius: 999px;
+      padding: 3px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      letter-spacing: -0.02em;
+    }
+    p.lead {
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+    .video-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    video {
+      width: 100%;
+      max-width: 340px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: #141416;
+    }
+    .steps {
+      width: 100%;
+      text-align: left;
+      margin: 0;
+      padding-left: 20px;
+      color: #2f2f2c;
+    }
+    .steps li {
+      margin-bottom: 6px;
+    }
+    .links {
+      margin-top: 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">Google Play Review Demonstration</span>
+    <h1>AimForge — Foreground Service (<code>specialUse</code>) Demo</h1>
+    <p class="lead">
+      Demonstrates user-initiated activation, visible center-screen crosshair overlay across apps,
+      persistent foreground notification, and instant user stop control.
+    </p>
+
+    <section class="video-card">
+      <video controls autoplay muted playsinline loop preload="metadata">
+        <source src="fgs-demo.mp4" type="video/mp4" />
+        Your browser does not support HTML5 video. <a href="fgs-demo.mp4">Download demo video</a>.
+      </video>
+
+      <ol class="steps">
+        <li>User navigates to the <strong>Crosshair</strong> tab in AimForge and toggles <strong>Enable Custom Crosshair Overlay</strong> on.</li>
+        <li><code>OverlayService</code> starts immediately as a <code>specialUse</code> foreground service and renders the translucent center-screen crosshair.</li>
+        <li>User switches to the home screen and Android Settings while the non-interactive crosshair stays centered on top.</li>
+        <li>User expands the persistent <strong>AimForge Crosshair Active</strong> notification and taps <strong>Disable Overlay</strong> to stop the service immediately.</li>
+      </ol>
+    </section>
+
+    <p class="links">
+      Direct MP4: <a href="fgs-demo.mp4">fgs-demo.mp4</a> &nbsp;·&nbsp;
+      Privacy Policy: <a href="./">Privacy Policy</a>
+    </p>
+  </main>
+</body>
+</html>
