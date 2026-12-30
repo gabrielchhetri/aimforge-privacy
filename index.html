@@ -89,13 +89,13 @@
     <header class="header">
       <span class="badge">AimForge Android App</span>
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective Date: December 29, 2026</p>
+      <p class="updated">Effective Date: December 30, 2026</p>
     </header>
 
     <section class="card">
       <h2>1. Data Collection, Local Storage &amp; Advertising</h2>
       <p>
-        AimForge stores your sensitivity profiles, custom crosshair configurations, and appearance
+        AimForge stores your sensitivity profiles, custom reticle configurations, and appearance
         preferences (such as Light or Dark mode) locally on your device using Android DataStore.
         AimForge does not require an account and does not collect or sell personal profiles or
         gameplay telemetry.
@@ -123,18 +123,6 @@
       <h2>2. Permissions Used</h2>
       <ul>
         <li>
-          <strong>Display over other apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong>
-          Used solely to render your chosen visual center-screen crosshair overlay and optional
-          quick-apply sensitivity reference card on top of other apps. The crosshair overlay
-          is non-interactive, passes all touch input straight through to the app underneath, and
-          never displays advertisements.
-        </li>
-        <li>
-          <strong>Foreground Service &amp; Notifications (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>POST_NOTIFICATIONS</code>):</strong>
-          Used only while you explicitly enable the overlay so Android keeps the visible reticle
-          running during gameplay and provides a persistent control to disable the overlay anytime.
-        </li>
-        <li>
           <strong>Network Access (<code>INTERNET</code>):</strong>
           Used by Google AdMob and Google's User Messaging Platform (UMP) SDK to request
           advertisements, load regional consent forms, and measure ad delivery.
@@ -146,6 +134,10 @@
           capping, and measurement.
         </li>
       </ul>
+      <p style="margin-top: 12px;">
+        AimForge does <strong>not</strong> request overlay (<code>SYSTEM_ALERT_WINDOW</code>),
+        accessibility, foreground service, or background game-interaction permissions.
+      </p>
     </section>
 
     <section class="card">
@@ -162,11 +154,12 @@
     <section class="card">
       <h2>4. Third-Party Trademarks</h2>
       <p>
-        AimForge is an independent sensitivity calculator and visual center-screen crosshair
-        utility. It is not affiliated with, endorsed by, or sponsored by Free Fire (Garena),
-        PUBG Mobile (Krafton / Tencent), Call of Duty: Mobile (Activision), BGMI, Blood Strike
-        (NetEase), Delta Force Mobile, Arena Breakout, or Standoff 2
-        (Axlebolt). All product names and trademarks belong to their respective owners.
+        AimForge is an independent offline sensitivity calculator and in-app reticle design
+        studio. It does not overlay, launch, modify, or interact with third-party games. It is not
+        affiliated with, endorsed by, or sponsored by Free Fire (Garena), PUBG Mobile (Krafton /
+        Tencent), Call of Duty: Mobile (Activision), BGMI, Blood Strike (NetEase), Delta Force
+        Mobile, Arena Breakout, or Standoff 2 (Axlebolt). All product names and trademarks belong
+        to their respective owners.
       </p>
     </section>
 
