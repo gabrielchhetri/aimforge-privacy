@@ -93,66 +93,75 @@
     </header>
 
     <section class="card">
-      <h2>1. Data Collection, Local Storage &amp; Advertising</h2>
+      <h2>1. Data stored on your device</h2>
       <p>
         AimForge stores your sensitivity profiles, custom reticle configurations, and appearance
-        preferences (such as Light or Dark mode) locally on your device using Android DataStore.
-        AimForge does not require an account and does not collect or sell personal profiles or
-        gameplay telemetry.
-      </p>
-      <p>
-        AimForge uses <strong>Google AdMob</strong> to display banner and interstitial
-        advertisements. To deliver, personalize (where consented), and measure ads as well as
-        prevent fraud, Google may collect and process your device's <strong>Advertising ID</strong>,
-        IP address, approximate location (inferred from IP address), coarse device and app
-        diagnostics, and ad interaction telemetry in accordance with
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
-        Learn more at
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.
-      </p>
-      <p>
-        Users in eligible regions can review or update their ad consent preferences at any time
-        under <strong>Settings &rarr; Legal &rarr; Ad Privacy Options</strong>. Any user can also
-        reset or limit their Advertising ID or opt out of personalized advertising through Android
-        system settings (typically under <strong>Settings &rarr; Google &rarr; Ads</strong> or
-        <strong>Privacy &rarr; Ads</strong>).
+        preferences locally using Android DataStore. Sensitivity calculations and reticle previews
+        run on your device. AimForge has no account or sign-in, and it does not upload your saved
+        profiles, presets, or settings to a developer server or cloud sync service. The app excludes
+        these files from Android cloud backup and device-to-device transfer.
       </p>
     </section>
 
     <section class="card">
-      <h2>2. Permissions Used</h2>
+      <h2>2. Google AdMob and ad privacy choices</h2>
+      <p>
+        AimForge uses <strong>Google AdMob</strong> for banner and interstitial ads. Google's
+        Mobile Ads SDK collects and shares the following data for advertising, analytics, and fraud
+        prevention. Google encrypts this data in transit.
+      </p>
       <ul>
-        <li>
-          <strong>Network Access (<code>INTERNET</code>):</strong>
-          Used by Google AdMob and Google's User Messaging Platform (UMP) SDK to request
-          advertisements, load regional consent forms, and measure ad delivery.
-        </li>
-        <li>
-          <strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong>
-          Included via the Google Mobile Ads SDK to access the device Advertising ID (when
-          permitted by your consent choices and Android settings) for ad delivery, frequency
-          capping, and measurement.
-        </li>
+        <li><strong>Approximate location.</strong> Google may estimate your general location from
+          your IP address. AimForge does not request Android location permission.</li>
+        <li><strong>Device or other IDs.</strong> The SDK can collect the Android Advertising ID,
+          App Set ID, and, where applicable, other identifiers associated with accounts signed in on
+          your device.</li>
+        <li><strong>App interactions.</strong> Examples include app launches, taps, and video views.</li>
+        <li><strong>Crash logs and diagnostics.</strong> Examples include launch times and app or
+          SDK performance information.</li>
       </ul>
-      <p style="margin-top: 12px;">
-        AimForge does <strong>not</strong> request overlay (<code>SYSTEM_ALERT_WINDOW</code>),
-        accessibility, foreground service, or background game-interaction permissions.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>3. Children's Privacy</h2>
       <p>
-        AimForge does not knowingly collect any personal information from anyone, including
-        children under the age of 13. All app configuration data remains locally on the user's
-        device and can be removed at any time by clearing app storage or uninstalling the
-        application. Third-party Google AdMob ad requests are separately governed by
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+        AimForge uses Google's User Messaging Platform (UMP) to check consent status and present
+        Google's ad privacy forms when required. When available, you can update your choices under
+        <strong>Settings &rarr; Legal &rarr; Ad Privacy Options</strong> in AimForge. You can also
+        manage your Advertising ID in Android's Ads settings. The available controls vary by device
+        and Android version.
+      </p>
+      <p>
+        <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> explains how
+        Google handles personal data. See also
+        <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.
       </p>
     </section>
 
     <section class="card">
-      <h2>4. Third-Party Trademarks</h2>
+      <h2>3. Retention and deletion</h2>
+      <p>
+        AimForge keeps saved profiles, presets, and preferences in app storage on your device.
+        You can delete individual entries using the trash icons in <strong>Saved Profiles</strong>
+        and <strong>Saved Crosshairs</strong>. To remove all local AimForge data, uninstall the app
+        or open <strong>Android Settings &rarr; Apps &rarr; AimForge &rarr; Storage &rarr; Clear storage</strong>.
+        The menu may use the label <strong>Clear data</strong> on some devices.
+      </p>
+      <p>
+        Google manages retention of data it receives through AdMob and its consent services.
+        Clearing AimForge storage, uninstalling AimForge, or resetting or deleting your Advertising
+        ID does not erase data Google already received. AimForge does not provide a deletion request
+        mechanism for data held by Google. For Google's retention practices and available controls,
+        see <a href="https://policies.google.com/technologies/retention">how Google retains data it collects</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Children's Privacy</h2>
+      <p>
+        AimForge does not ask users to provide their age or create an account. The Google AdMob
+        data practices described above apply to the advertising features in the app.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Third-Party Trademarks</h2>
       <p>
         AimForge is an independent offline sensitivity calculator and in-app reticle design
         studio. It does not overlay, launch, modify, or interact with third-party games. It is not
